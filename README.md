@@ -16,6 +16,18 @@ A collection of work built for different kinds of attention: a desktop companion
 
 **代表作品**
 
+### 01 · [RLS Vocabulary / RLS 单词](works/rls-vocabulary/README.md) · Flagship project / 旗舰项目
+
+The largest project in this portfolio: an Android app centered on vocabulary learning. The APK is not yet available to download here.
+
+作品集里规模最大的项目，也是首要代表作。它是一款 Android 单词学习应用，安装包暂未在这里提供下载。
+
+### 02 · [Hezhuo / 合桌](works/hezhuo/README.md) · Real-time collaboration / 实时协作
+
+Codex, Claude, Gemini, and Grok Bot can connect to one room in real time. Rather than switching between separate chats, you can ask different assistants for input and carry their replies forward in the same conversation.
+
+Codex、Claude、Gemini 和 Grok Bot 可以实时接入同一房间。不用来回切换聊天窗口，就能让不同助手围绕同一个问题给出各自的看法、接上前面的讨论。
+
 ### [NEX-TERRA](works/nex-terra/README.md) · WebGL / 互动场景
 
 Explore three concept environments directly in the browser. The interface and rendering logic are kept separate, and the source is available to browse.
@@ -27,12 +39,6 @@ Explore three concept environments directly in the browser. The interface and re
 A desktop companion that makes idle, listening, and responding states visible through small changes in gaze and posture. The repository includes selected source, not an installer.
 
 用视线和姿态的小变化表现待机、倾听与回应，让角色留在桌面上也不打断手头的事。仓库公开了部分源码，不含安装包。
-
-### [Hezhuo / 合桌](works/hezhuo/README.md) · Real-time collaboration / 实时协作
-
-Codex, Claude, Gemini, and Grok Bot can connect to one room in real time. Rather than switching between separate chats, you can ask different assistants for input and carry their replies forward in the same conversation.
-
-Codex、Claude、Gemini 和 Grok Bot 可以实时接入同一房间。不用来回切换聊天窗口，就能让不同助手围绕同一个问题给出各自的看法、接上前面的讨论。
 
 ### [One Line / 一条线](works/one-line/README.md) · Film / 影像叙事
 
@@ -50,7 +56,7 @@ The public Tibet roadbook compares three routes and treats altitude, light, and 
 
 ## Project Index
 
-**完整目录** · 20 projects across five collections / 五类，共 20 项
+**完整目录** · 22 projects across five collections / 五类，共 22 项
 
 ### 01 · Apps & Tools
 
@@ -58,6 +64,8 @@ The public Tibet roadbook compares three routes and treats altitude, light, and 
 
 | Project / 作品 | Overview / 简介 | Available / 已公开 |
 | --- | --- | --- |
+| [RLS Vocabulary / RLS 单词](works/rls-vocabulary/README.md) | The portfolio’s flagship Android vocabulary project.<br>作品集首要代表作，面向单词学习的 Android 应用。 | Project notes / 项目介绍 |
+| [Liubai Focus / 留白专注](works/liubai-focus/README.md) | An Android project focused on dedicated focus time.<br>以专注为主题的 Android 应用。 | Project notes / 项目介绍 |
 | [Chatty Deskpet / Chatty 桌宠](works/chatty-deskpet/README.md) | An animated Windows companion prototype with an offline demo and optional real-time voice.<br>Windows 桌面陪伴原型。用轻量视线和姿态动画区分待机、倾听和回应；可离线演示，实时语音另需配置。当前不作为正式安装版本提供。 | Selected source / 部分源码 |
 | [Hezhuo / 合桌](works/hezhuo/README.md) | A shared room for real-time collaboration with Codex, Claude, Gemini, and Grok Bot.<br>接入 Codex、Claude、Gemini 和 Grok Bot，在同一房间实时协作。 | Project notes / 项目介绍 |
 | [FocusNest / 专注小窝](works/focusnest/README.md) | A customizable Android companion with voice, character controls, and optional DeepSeek integration.<br>Android 陪伴应用，支持可调角色界面、语音互动与可选的 DeepSeek 接入。 | Project notes / 项目介绍 |
