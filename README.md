@@ -50,7 +50,7 @@ The public Tibet roadbook compares three routes and treats altitude, light, and 
 
 ## Project Index
 
-**完整目录** · 21 projects across five collections / 五类，共 21 项
+**完整目录** · 20 projects across five collections / 五类，共 20 项
 
 ### 01 · Apps & Tools
 
@@ -73,7 +73,6 @@ The public Tibet roadbook compares three routes and treats altitude, light, and 
 | [NEX-TERRA](works/nex-terra/README.md) | An interactive browser scene built with native WebGL, without external libraries.<br>网页互动场景。页面布局、交互逻辑和场景绘制分文件组织。 | Selected source / 部分源码 |
 | [Fjord Café / 峡湾咖啡馆](works/fjord-cafe/README.md) | A Three.js study of fjord terrain, lighting, and ambient sound.<br>Three.js 互动场景，围绕峡湾地形、咖啡馆、光线和环境声音组织。 | Project notes / 项目介绍 |
 | [Japanese Village / 日本村落](works/jp-village/README.md) | A Three.js village scene shaped by roads, buildings, and surrounding terrain.<br>Three.js 互动场景，用道路串联建筑与周边自然景观。 | Project notes / 项目介绍 |
-| [Pelican on a Bicycle / 鹈鹕骑车](works/pelican-bike/README.md) | A standalone SVG animation study.<br>同步车轮、曲柄和腿部动作的单文件小动画。 | Demo / 演示 |
 | [Floating Island / 浮空岛](works/floating-island/README.md) | A low-poly Three.js scene built from procedural geometry.<br>不依赖外部模型或贴图的低多边形浮空岛。 | Source / 源码 |
 
 ### 03 · Film & 3D
