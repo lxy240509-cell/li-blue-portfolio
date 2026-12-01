@@ -4,7 +4,7 @@
 
 RLS Vocabulary is the largest project in this portfolio. It combines vocabulary study, scheduled review, dictionary lookup, and competitive practice in one Android app. English and Russian keep separate learning progress.
 
-The first three versions were co-developed. Blue Li completed most of the work on Version 28. Original contributor and third-party asset credits are retained in the app.
+The first three versions were co-developed. Blue Li independently developed the following 25 versions, from Version 4 through Version 28. Original contributor and third-party asset credits are retained in the app.
 
 | Feature | What it does |
 | --- | --- |
@@ -24,7 +24,7 @@ The first three versions were co-developed. Blue Li completed most of the work o
 
 RLS 单词是这份作品集中规模最大的项目。它把背词、到期复习、查词和人机对练放在同一个 Android 应用里，英语和俄语分别保存学习进度。
 
-前三版为共同开发；第 28 版主要由 Blue Li 完成。应用内保留原有开发署名和第三方素材署名。
+前三版为共同开发；后 25 版（第 4 至第 28 版）由 Blue Li 独立开发。应用内保留原有开发署名和第三方素材署名。
 
 - **词库：** 英语覆盖四级、六级、考研、雅思、托福等备考方向；俄语包含分级词库，以及按 ТРКИ B1、B2、C1 最低词汇匹配的词表。支持多词库合并去重。
 - **背词：** 支持翻卡自评和四选一两种背法，按新词、到期词、混合或错词安排一轮；可暂停后继续。
