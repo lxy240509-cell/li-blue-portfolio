@@ -1,53 +1,111 @@
-# Li Blue · Portfolio / 个人作品集
+# Li Blue · Portfolio
 
-A collection of desktop and mobile apps, browser games, interactive environments, short films, presentations, and travel guides. Browse the project pages for design goals, implementation notes, and the files available for each work.
+**Software, interactive worlds, films, and field guides.**
 
-这里收录我的桌面与移动应用、网页游戏、互动场景、三维影像、演示文稿和旅行路书。按项目整理设计思路、功能亮点和可查看的资料。尚未发布的附件不提供占位下载链接。
+A collection of work built for different kinds of attention: a desktop companion that fits into the background, a world that invites exploration, a film that unfolds in two parts, and itineraries designed around the time people actually have.
 
-## Apps & tools / 应用与工具
+**个人作品集**
 
-| Project / 作品 | Overview / 简介 |
-| --- | --- |
-| [Chatty Deskpet / Chatty 桌宠](works/chatty-deskpet/README.md) | Windows 桌面陪伴原型。用轻量视线和姿态动画区分待机、倾听和回应；可离线演示，实时语音另需配置。当前不作为正式安装版本提供。 |
-| [Hezhuo / 合桌](works/hezhuo/README.md) | 面向多助手协作的 Android 客户端与网页原型。公开页仅介绍项目，避免暴露配对配置与内部服务地址。 |
-| [FocusNest / 专注小窝](works/focusnest/README.md) | Android 陪伴应用，支持可调角色界面、语音互动与可选的 DeepSeek 接入。 |
-| [Glimmer Tasks / 微光任务](works/glimmer-tasks/README.md) | 轻量 Windows 待办组件，收录任务模型、窗口布局与构建脚本；公开副本不含个人任务数据。 |
+从桌面应用到互动场景、影像与旅行路书。这里记录每件作品的设计取舍：桌宠怎样融入日常，三维场景怎样引导探索，影片怎样组织叙事，行程怎样给交通和休息留出余量。
 
-## Games & interactive scenes / 游戏与互动
+[Selected Work · 代表作品](#selected-work) · [Project Index · 完整目录](#project-index) · [Availability · 文件说明](#availability)
 
-| Project / 作品 | Overview / 简介 |
-| --- | --- |
-| [Dimension Arena / 异次元擂台](works/dimension-arena/README.md) | 网页对战游戏，分别适配键鼠和触屏。作品包含战斗规则、即时反馈和两套交互布局。 |
-| [NEX-TERRA](works/nex-terra/README.md) | 网页互动场景。页面布局、交互逻辑和场景绘制分文件组织。 |
-| [Fjord Café / 峡湾咖啡馆](works/fjord-cafe/README.md) | Three.js 互动场景，围绕峡湾地形、咖啡馆、光线和环境声音组织。 |
-| [Japanese Village / 日本村落](works/jp-village/README.md) | Three.js 互动场景，用道路串联建筑与周边自然景观。 |
+---
 
-## Film & 3D / 影像与三维
+## Selected Work
 
-| Project / 作品 | Overview / 简介 |
-| --- | --- |
-| [One Line / 一条线](works/one-line/README.md) | 围绕十五五主题组织的双篇影片：上篇回顾成果，下篇展望未来。另有同主题演示文稿。 |
-| [Blue Sunset / 蓝色日落寄给你](works/blue-sunset/README.md) | 音乐影像作品，保留 1080p、60 fps 成片。 |
-| [World / 世界](works/world/README.md) | 三维概念影片。以点、线、面、形体和时间串联不同场景，留存 Blender 工程与 4K 成片。 |
-| [RAINFORM / 雨爱](works/rainform/README.md) | 以雨景为线索的三维音乐影像，保留完整成片。 |
-| [I Offered My Heart to the Moon / 我本将心向明月](works/moon/README.md) | 三维概念 MV，留存多个剪辑版本，整理时以第 8 版发行成片为代表。 |
-| [One Thought / 一念](works/one-thought/README.md) | 独立影像作品，已整理 1080p 成片。 |
-| [AFTERGLOW / 余晖](works/afterglow/README.md) | 独立影像作品，已整理 1080p 成片。 |
+**代表作品**
 
-## Presentations / 演示文稿
+### [NEX-TERRA](works/nex-terra/README.md) · WebGL / 互动场景
 
-| Project / 作品 | Overview / 简介 |
-| --- | --- |
-| [Toward 2035 / 十五五 · 奔向 2035](works/five-year-plan/README.md) | 演示项目包含演讲稿、动画宣讲版与浅色插画版，围绕已有成果和未来发展展开。 |
+Explore three concept environments directly in the browser. The interface and rendering logic are kept separate, and the source is available to browse.
 
-## Travel guides / 旅行建议书
+在浏览器里探索三座概念场景。界面与渲染逻辑分开，可以从源码看到场景是如何搭起来的。
 
-| Project / 作品 | Overview / 简介 |
-| --- | --- |
-| [Tibet & Xinjiang / 西藏与新疆](works/tibet-xinjiang/README.md) | 西藏与新疆旅行演示项目，另有西藏行摄路书，按路线、海拔、行前准备及摄影主题组织。 |
-| [Tonghua & Ji’an / 通化与集安](works/tonghua-jian/README.md) | 通化与集安三天两晚慢游方案，按天列出路线、餐饮、交通、预算和备选。 |
-| [Seoul Winter Study / 首尔冬校出行](works/seoul-winter-school/README.md) | 脱敏版住宿与课余出行方案，保留地铁、通勤和行程取舍，不收录个人订单。 |
+### [Chatty Deskpet / Chatty 桌宠](works/chatty-deskpet/README.md) · Windows / 桌面交互
 
-## Files / 文件说明
+A desktop companion that makes idle, listening, and responding states visible through small changes in gaze and posture. The repository includes selected source, not an installer.
 
-源码与路书从各自项目页进入。旅行资料是历史方案，出行前请复核时间、价格和规定。公开视频、安装包或演示文件仍以实际发布为准。
+用视线和姿态的小变化表现待机、倾听与回应，让角色留在桌面上也不打断手头的事。仓库公开了部分源码，不含安装包。
+
+### [One Line / 一条线](works/one-line/README.md) · Film / 影像叙事
+
+A two-part film that pairs a retrospective with a look ahead. The project page describes the structure; the full film is not hosted here.
+
+上篇回顾已发生的变化，下篇转向未来规划。项目页介绍双篇结构，仓库暂未收录完整成片。
+
+### [Tibet & Xinjiang / 西藏与新疆](works/tibet-xinjiang/README.md) · Editorial / 旅行路书
+
+The public Tibet roadbook compares three routes and treats altitude, light, and travel time as part of the itinerary.
+
+公开版西藏路书对比三条路线，把海拔、拍摄光线与交通时间都纳入安排。
+
+---
+
+## Project Index
+
+**完整目录** · 19 projects across five collections / 五类，共 19 项
+
+### 01 · Apps & Tools
+
+**应用与工具**
+
+| Project / 作品 | Overview / 简介 | Available / 已公开 |
+| --- | --- | --- |
+| [Chatty Deskpet / Chatty 桌宠](works/chatty-deskpet/README.md) | An animated Windows companion prototype with an offline demo and optional real-time voice.<br>Windows 桌面陪伴原型。用轻量视线和姿态动画区分待机、倾听和回应；可离线演示，实时语音另需配置。当前不作为正式安装版本提供。 | Selected source / 部分源码 |
+| [Hezhuo / 合桌](works/hezhuo/README.md) | An Android and web prototype for working with multiple assistants in one room.<br>面向多助手协作的 Android 客户端与网页原型。公开页仅介绍项目，避免暴露配对配置与内部服务地址。 | Project notes / 项目介绍 |
+| [FocusNest / 专注小窝](works/focusnest/README.md) | A customizable Android companion with voice, character controls, and optional DeepSeek integration.<br>Android 陪伴应用，支持可调角色界面、语音互动与可选的 DeepSeek 接入。 | Project notes / 项目介绍 |
+| [Glimmer Tasks / 微光任务](works/glimmer-tasks/README.md) | A compact C# / WPF task widget for Windows.<br>轻量 Windows 待办组件，收录任务模型、窗口布局与构建脚本；公开副本不含个人任务数据。 | Selected source / 部分源码 |
+
+### 02 · Games & Interactive Scenes
+
+**游戏与互动场景**
+
+| Project / 作品 | Overview / 简介 | Available / 已公开 |
+| --- | --- | --- |
+| [Dimension Arena / 异次元擂台](works/dimension-arena/README.md) | A browser fighting game designed for both keyboard and touch controls.<br>网页对战游戏，分别适配键鼠和触屏。作品包含战斗规则、即时反馈和两套交互布局。 | Selected source / 部分源码 |
+| [NEX-TERRA](works/nex-terra/README.md) | An interactive browser scene built with native WebGL, without external libraries.<br>网页互动场景。页面布局、交互逻辑和场景绘制分文件组织。 | Selected source / 部分源码 |
+| [Fjord Café / 峡湾咖啡馆](works/fjord-cafe/README.md) | A Three.js study of fjord terrain, lighting, and ambient sound.<br>Three.js 互动场景，围绕峡湾地形、咖啡馆、光线和环境声音组织。 | Project notes / 项目介绍 |
+| [Japanese Village / 日本村落](works/jp-village/README.md) | A Three.js village scene shaped by roads, buildings, and surrounding terrain.<br>Three.js 互动场景，用道路串联建筑与周边自然景观。 | Project notes / 项目介绍 |
+
+### 03 · Film & 3D
+
+**影像与三维**
+
+| Project / 作品 | Overview / 简介 | Available / 已公开 |
+| --- | --- | --- |
+| [One Line / 一条线](works/one-line/README.md) | A two-part film pairing a retrospective with a look ahead.<br>围绕十五五主题组织的双篇影片：上篇回顾成果，下篇展望未来。另有同主题演示文稿。 | Project notes / 项目介绍 |
+| [Blue Sunset / 蓝色日落寄给你](works/blue-sunset/README.md) | A music film with an archived 1080p, 60 fps master.<br>音乐影像作品，保留 1080p、60 fps 成片。 | Project notes / 项目介绍 |
+| [World / 世界](works/world/README.md) | A 3D study of points, lines, planes, form, and time; archived in 4K.<br>三维概念影片。以点、线、面、形体和时间串联不同场景，留存 Blender 工程与 4K 成片。 | Project notes / 项目介绍 |
+| [RAINFORM / 雨爱](works/rainform/README.md) | A 3D music video structured around rain imagery.<br>以雨景为线索的三维音乐影像，保留完整成片。 | Project notes / 项目介绍 |
+| [I Offered My Heart to the Moon / 我本将心向明月](works/moon/README.md) | A 3D concept music video refined through multiple edits.<br>三维概念 MV，留存多个剪辑版本，整理时以第 8 版发行成片为代表。 | Project notes / 项目介绍 |
+| [One Thought / 一念](works/one-thought/README.md) | A short film archived in 1080p.<br>独立影像作品，已整理 1080p 成片。 | Project notes / 项目介绍 |
+| [AFTERGLOW / 余晖](works/afterglow/README.md) | A short film archived in 1080p.<br>独立影像作品，已整理 1080p 成片。 | Project notes / 项目介绍 |
+
+### 04 · Presentations
+
+**演示文稿**
+
+| Project / 作品 | Overview / 简介 | Available / 已公开 |
+| --- | --- | --- |
+| [Toward 2035 / 十五五 · 奔向 2035](works/five-year-plan/README.md) | A presentation series with an animated speaking deck and an illustrated edition.<br>演示项目包含演讲稿、动画宣讲版与浅色插画版，围绕已有成果和未来发展展开。 | Project notes / 项目介绍 |
+
+### 05 · Travel Guides
+
+**旅行路书**
+
+| Project / 作品 | Overview / 简介 | Available / 已公开 |
+| --- | --- | --- |
+| [Tibet & Xinjiang / 西藏与新疆](works/tibet-xinjiang/README.md) | A regional presentation project and a photography-focused Tibet roadbook.<br>西藏与新疆旅行演示项目，另有西藏行摄路书，按路线、海拔、行前准备及摄影主题组织。 | Guide / 路书 |
+| [Tonghua & Ji’an / 通化与集安](works/tonghua-jian/README.md) | A three-day itinerary with transport, food, costs, and alternatives.<br>通化与集安三天两晚慢游方案，按天列出路线、餐饮、交通、预算和备选。 | Guide / 路书 |
+| [Seoul Winter Study / 首尔冬校出行](works/seoul-winter-school/README.md) | A de-identified guide to lodging, commutes, and exploring Seoul between classes.<br>脱敏版住宿与课余出行方案，保留地铁、通勤和行程取舍，不收录个人订单。 | Guide / 路书 |
+
+---
+
+## Availability
+
+**文件说明**
+
+Project pages show what is available now. Source listings are not necessarily complete builds. Full films, APKs, and original presentation decks are not currently hosted in this repository.
+
+各项目页标注实际公开的资料。部分源码不等于可直接运行的完整工程；完整版视频、APK 和演示文稿原件目前未上传。旅行路书为历史方案，出行前请复核交通、价格和当地规定。
