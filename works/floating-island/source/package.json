@@ -1,0 +1,14 @@
+{
+  "name": "threejs-modeling",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "three.js 程序化建模工作区：可编辑场景 + 单文件 HTML 打包",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.186.1"
+  }
+}
