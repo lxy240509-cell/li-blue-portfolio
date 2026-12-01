@@ -1,8 +1,10 @@
 # RLS Vocabulary / RLS 单词
 
-**01 · Flagship project · English and Russian vocabulary learning on Android**
+**01 · Flagship project · English and Russian vocabulary learning on Android · Version 28**
 
 RLS Vocabulary is the largest project in this portfolio. It combines vocabulary study, scheduled review, dictionary lookup, and competitive practice in one Android app. English and Russian keep separate learning progress.
+
+The first three versions were co-developed. Li Blue led and completed most of the work on Version 28. Original contributor and third-party asset credits are retained in the app.
 
 | Feature | What it does |
 | --- | --- |
@@ -18,9 +20,11 @@ RLS Vocabulary is the largest project in this portfolio. It combines vocabulary 
 
 ## 中文
 
-**01 · 旗舰项目 · Android 英俄词汇学习**
+**01 · 旗舰项目 · Android 英俄词汇学习 · 第 28 版**
 
 RLS 单词是这份作品集中规模最大的项目。它把背词、到期复习、查词和人机对练放在同一个 Android 应用里，英语和俄语分别保存学习进度。
+
+前三版为共同开发；第 28 版主要由李轩宇完成。应用内保留原有开发署名和第三方素材署名。
 
 - **词库：** 英语覆盖四级、六级、考研、雅思、托福等备考方向；俄语包含分级词库，以及按 ТРКИ B1、B2、C1 最低词汇匹配的词表。支持多词库合并去重。
 - **背词：** 支持翻卡自评和四选一两种背法，按新词、到期词、混合或错词安排一轮；可暂停后继续。
