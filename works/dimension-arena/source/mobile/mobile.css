@@ -1,0 +1,98 @@
+/* Phone controls and safe-area-aware gameplay; desktop keyboard layout remains available. */
+.mobile-hint{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:11px 15px;margin-bottom:16px;border:1px solid #45533d;background:#283023;color:#b6c8a6;font-size:11px}
+.mobile-hint strong{color:#e9cf81;letter-spacing:2px;font-weight:500}
+.touch-controls,.touch-tools,.portrait-hint{display:none}
+.touch-guide{padding:13px 15px;background:#283024;border:1px solid #45513a;margin:16px 0;color:#d7d9bc}
+.touch-guide strong{font-size:13px;color:#efd09b}.touch-guide p{font-size:11px;line-height:1.9;margin:9px 0 0;color:#afbda6}
+.touch-device .primary-button{min-height:44px}
+.touch-device .mode-switch button,.touch-device .char-option{min-height:44px}
+.touch-device select{font-size:16px;min-height:44px}
+.touch-device .difficulty-setting .setting-label{font-size:10px}
+.touch-device .top-actions .icon-button{width:40px;height:40px}
+.touch-device .fighter-panel{margin-top:5px}
+body.touch-playing{overflow:hidden;overscroll-behavior:none}
+.touch-playing .arena,.touch-playing .arena:fullscreen{
+  position:fixed;inset:0;z-index:100;width:100%;height:100vh;height:100dvh;aspect-ratio:auto;border:0;background:#101b21;
+  display:flex;align-items:center;justify-content:center;touch-action:none;isolation:isolate
+}
+.touch-playing .arena canvas,.touch-playing .arena:fullscreen canvas{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.touch-playing .arena-grain{opacity:.02}
+.touch-playing .touch-controls{
+  display:flex;position:absolute;left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));
+  bottom:max(10px,env(safe-area-inset-bottom));justify-content:space-between;align-items:flex-end;gap:12px;z-index:8;pointer-events:none
+}
+.touch-movement{display:grid;grid-template-columns:62px 62px;grid-template-areas:"guard guard" "left right";gap:8px}
+.touch-guard{grid-area:guard;justify-self:center;width:76px}.touch-left{grid-area:left}.touch-right{grid-area:right}
+.touch-actions{display:grid;grid-template-columns:repeat(3,58px);gap:8px}
+.touch-key{
+  pointer-events:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+  height:53px;min-width:48px;padding:5px;border:1px solid #9da28788;border-bottom:3px solid #88917a88;
+  border-radius:12px;background:#1c2d2ed9;color:#e4e5c6;box-shadow:0 3px 12px #0003;
+  user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;touch-action:none;transition:background .08s,transform .08s
+}
+.touch-key b{font:700 21px/1.1 "Microsoft YaHei",sans-serif;pointer-events:none}
+.touch-key span{font:8px/1.2 system-ui,sans-serif;letter-spacing:.5px;color:#b2bca6;pointer-events:none}
+.touch-key.is-held{transform:translateY(2px);background:#6d7452e8;border-color:#e6d793;box-shadow:0 0 18px #f0c97033}
+.touch-key.unavailable{border-color:#5c685c88;color:#a8b19d}
+.touch-key.touch-attack{background:#e48a4be8;color:#15201a;border-color:#ffc18e}
+.touch-attack span{color:#382e20}.touch-key.touch-attack.is-held{background:#ffc078}
+.touch-key.touch-ultimate{border-color:#c7956388;color:#f7c38e}.touch-ultimate b{font-size:16px}
+.touch-key.is-ready{background:#ab6d32e8;border-color:#ffe3a4;box-shadow:0 0 22px #ffc77770;color:#fff0be}.touch-key.is-ready span{color:#fff0be}
+.touch-playing .touch-tools{
+  display:flex;position:absolute;bottom:max(14px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);
+  gap:5px;z-index:8;align-items:center
+}
+.touch-tools button{min-width:44px;min-height:42px;border:1px solid #68775c77;background:#172629d9;border-radius:8px;color:#b6c6ad;font-size:11px;touch-action:manipulation}
+.touch-playing .hud{top:max(12px,env(safe-area-inset-top));left:max(4%,env(safe-area-inset-left));right:max(4%,env(safe-area-inset-right));grid-template-columns:1fr 66px 1fr;gap:15px}
+.touch-playing .hud-name strong{font-size:16px}.touch-playing .hud-name>span{font-size:7px}.touch-playing .hud-name b{font-size:12px}
+.touch-playing .health-track{height:12px}.touch-playing .timer strong{font-size:35px}.touch-playing .timer>span{font-size:7px}
+.touch-playing .energy-track{height:4px}.touch-playing .energy-row>span{font-size:9px}
+.touch-playing .match-announcement{top:32%;font-size:clamp(34px,7vw,65px)}
+.touch-playing .battle-toast{top:22%;font-size:15px}
+.touch-playing .dialog-card{width:min(340px,75%);padding:22px}.touch-playing .dialog-card h2{font-size:26px}
+.touch-playing .dialog-card .primary-button{min-height:44px;font-size:13px}.touch-playing .dialog-card p{font-size:12px}
+.touch-playing .secondary-button{min-height:44px;font-size:12px}
+.touch-playing .overlay-panel{z-index:12}
+.touch-device dialog{max-height:calc(100dvh - 30px);overflow-y:auto;overscroll-behavior:contain}
+.touch-device dialog .guide-columns{display:none}
+@media(orientation:landscape) and (max-height:600px){
+  .touch-device .topbar{height:58px}.touch-device main{padding-top:18px}
+  .touch-device .page-heading{margin-bottom:16px}.touch-device .page-heading h1{font-size:24px}
+  .touch-device .fighter-panel,.touch-device .below-arena,.touch-device footer,.touch-device .room-badge{display:none}
+  .touch-device .workspace{grid-template-columns:1fr}.touch-device .mobile-hint{margin-bottom:12px}
+  .touch-playing .touch-guard{height:43px}.touch-playing .touch-key{height:49px}
+  .touch-playing .touch-actions,.touch-playing .touch-movement{gap:6px}
+  .touch-playing .dialog-card{padding:15px 25px}.touch-playing .dialog-card h2{margin:10px 0;font-size:23px}
+  .touch-playing .dialog-card p{margin:5px 0 10px}.touch-playing .scoreboard{font-size:32px;margin:6px 0 10px}
+}
+@media(orientation:portrait){
+  .touch-playing .arena canvas,.touch-playing .arena:fullscreen canvas{
+    position:absolute;left:0;top:calc(64px + env(safe-area-inset-top));width:100%;height:auto;aspect-ratio:16/9
+  }
+  .touch-playing .hud{top:calc(72px + env(safe-area-inset-top));left:5%;right:5%;grid-template-columns:1fr 43px 1fr;gap:8px}
+  .touch-playing .hud-name strong{font-size:12px}.touch-playing .hud-name>span{font-size:5px}.touch-playing .hud-name b{font-size:9px;padding:0 4px}
+  .touch-playing .health-track{height:8px}.touch-playing .timer strong{font-size:26px}.touch-playing .timer>span{font-size:5px;letter-spacing:1px}
+  .touch-playing .energy-row{margin-top:4px;gap:5px}.touch-playing .energy-row>span{font-size:7px}
+  .touch-playing .portrait-hint{display:block;position:absolute;top:calc(79px + env(safe-area-inset-top) + 56.25vw);left:0;right:0;text-align:center;color:#91a68e;font-size:11px;letter-spacing:1px}
+  .touch-playing .touch-tools{top:calc(10px + env(safe-area-inset-top));bottom:auto;left:auto;right:max(12px,env(safe-area-inset-right));transform:none}
+  .touch-playing .touch-controls{bottom:max(26px,env(safe-area-inset-bottom));left:12px;right:12px}
+  .touch-playing .touch-movement{grid-template-columns:54px 54px;gap:7px}
+  .touch-playing .touch-actions{grid-template-columns:repeat(3,54px);gap:7px}.touch-playing .touch-key{height:58px}
+  .touch-playing .match-announcement{top:calc(85px + env(safe-area-inset-top) + 17vw);font-size:36px}
+  .touch-playing .battle-toast{top:calc(95px + env(safe-area-inset-top));font-size:11px;letter-spacing:2px}
+  .touch-playing .dialog-card{width:min(340px,90%)}
+}
+@media(max-width:370px){
+  .touch-playing .touch-movement{grid-template-columns:48px 48px;gap:5px}
+  .touch-playing .touch-actions{grid-template-columns:repeat(3,48px);gap:5px}
+  .touch-playing .touch-controls{left:8px;right:8px;gap:8px}.mobile-hint{font-size:9px}
+}
+@media(orientation:landscape) and (max-width:650px){
+  .touch-playing .touch-actions{grid-template-columns:repeat(3,50px)}
+  .touch-playing .touch-movement{grid-template-columns:52px 52px}.touch-playing .touch-tools{gap:3px}
+  .touch-tools button{font-size:10px;min-width:40px}.touch-playing .touch-controls{left:9px;right:9px}
+}
+
+.touch-device .topbar{gap:12px}
+.touch-device .match-settings{flex-wrap:wrap;gap:8px 12px}
+@media(max-width:600px){.touch-device .difficulty-setting{margin-left:0}.touch-device .match-settings{padding:10px}}

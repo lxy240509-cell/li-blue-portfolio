@@ -1,0 +1,22 @@
+{
+  "name": "chatty-deskpet",
+  "version": "0.1.0",
+  "description": "Chatty 桌面陪伴 V1：本地动态形象与可选实时语音",
+  "private": true,
+  "type": "module",
+  "main": "src/main.js",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "start": "electron .",
+    "preview": "node scripts/preview.js",
+    "test": "node --test tests/*.test.js",
+    "check": "node scripts/check.js"
+  },
+  "devDependencies": {
+    "electron": "45.4.1",
+    "jsdom": "^31.0.1",
+    "playwright": "1.65.1"
+  }
+}

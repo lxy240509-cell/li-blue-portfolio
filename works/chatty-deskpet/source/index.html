@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; media-src 'self' blob:; connect-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Chatty · 桌面陪伴</title>
+  <link rel="stylesheet" href="renderer/styles.css">
+</head>
+<body data-mode="stage" data-state="idle">
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="wordmark"><span class="flower">✳</span><span>Chatty</span><small>YOUR LITTLE COMPANY</small></div>
+      <nav class="window-actions" aria-label="窗口控制">
+        <button id="pin" class="icon-button" title="窗口置顶" aria-pressed="false" aria-label="窗口置顶">◇</button>
+        <button id="compact" class="icon-button" title="桌面小窗" aria-label="桌面小窗">▣</button>
+        <button id="fullscreen" class="icon-button" title="全屏 / Esc 返回" aria-label="全屏">⛶</button>
+        <button id="minimize" class="icon-button native-only" title="最小化并关闭麦克风" aria-label="最小化">−</button>
+        <button id="quit" class="icon-button native-only close" title="退出并关闭麦克风" aria-label="退出应用">×</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="portrait-scene" aria-label="Chatty 动态肖像">
+        <div class="scene-orbit orbit-one"></div><div class="scene-orbit orbit-two"></div>
+        <span class="petal p1">✧</span><span class="petal p2">✦</span><span class="petal p3">·</span>
+        <div class="portrait-halo"></div>
+        <div id="portrait-motion" class="portrait-motion">
+          <img id="portrait" src="assets/character.png" alt="橘色长发、花朵发饰与浅色蕾丝衣裙的 Chatty 半身形象" draggable="false">
+        </div>
+        <div class="portrait-floor"></div>
+        <div class="portrait-caption"><span class="caption-line"></span><span>把一小片温柔，放在桌面上。</span></div>
+        <button id="expand" class="compact-expand" title="展开陪伴空间">展开陪伴空间 ↗</button>
+      </section>
+
+      <section class="conversation-panel" aria-label="陪伴与语音控制">
+        <div class="eyebrow"><span class="status-dot"></span><span id="connection-label">离线陪伴 · 不使用麦克风</span></div>
+        <h1>我在这里。<br><span>慢慢说就好。</span></h1>
+        <p class="intro">一点轻盈的动作，一个随时可以暂停的小空间。</p>
+
+        <div class="dialogue-card" aria-live="polite" aria-atomic="true">
+          <div class="dialogue-meta"><span id="state-label">安静陪伴</span><span id="timer">OFFLINE</span></div>
+          <p id="caption">现在是离线动态预览。你可以先看看我的动作，再决定是否开启语音。</p>
+          <div class="sound-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+
+        <div class="demo-controls" aria-label="离线动作预览">
+          <button data-demo="listening"><span>◌</span> 倾听</button>
+          <button data-demo="thinking"><span>✧</span> 思考</button>
+          <button data-demo="speaking"><span>≋</span> 回应</button>
+          <button id="idle" aria-label="回到安静陪伴">↺</button>
+        </div>
+        <p class="fineprint motion-disclosure">动作演示不录音、不联网；肖像轻摆并非 3D 或口型同步。</p>
+
+        <div class="primary-actions">
+          <button id="connect" class="primary-button"><span>◉</span> 开启实时语音</button>
+          <button id="stop" class="stop-button" disabled>■ 结束</button>
+        </div>
+        <button id="local-mic" class="text-button">仅本机测试麦克风 ↗</button>
+        <div id="error" class="error-message" role="alert" hidden></div>
+        <div class="bottom-row"><button id="settings-open" class="text-button">音色与设置</button><span id="privacy-label">麦克风已关闭</span></div>
+      </section>
+    </main>
+
+    <footer class="footer"><span>DESKTOP COMPANION <b>01</b></span><span id="surface-note">本地运行 · 默认离线</span><span>Esc 随时结束语音</span></footer>
+  </div>
+
+  <dialog id="settings-dialog" aria-labelledby="settings-title">
+    <div class="dialog-heading"><div><span class="eyebrow">MAKE IT YOURS</span><h2 id="settings-title">声音与陪伴方式</h2></div><button id="settings-close" class="icon-button" aria-label="关闭设置">×</button></div>
+    <p>这是独立的桌面角色，不会自动接入 ChatGPT 中的 dot，也不共享它的记忆。</p>
+    <label class="field-label" for="voice">实时语音音色</label>
+    <select id="voice"><option value="marin">Marin · 默认音色</option><option value="coral">Coral</option><option value="shimmer">Shimmer</option><option value="cedar">Cedar</option></select>
+    <p class="fineprint">内置 AI 音色，不是声音克隆。选项变化在下一次连接生效。</p>
+    <label class="field-label" for="volume">播放音量 <span id="volume-value">80%</span></label>
+    <input id="volume" type="range" min="0" max="100" value="80">
+    <label class="toggle-line"><input id="motion" type="checkbox" checked> 轻微呼吸与摆动</label>
+    <div class="api-status"><b id="api-label">正在检查本机配置</b><span id="model-label"></span><p>此界面不接收 API 密钥。配置方式见 README，密钥只由本机主进程读取。</p></div>
+    <label class="consent-line"><input id="consent" type="checkbox"><span>我知道实时语音会将麦克风音频发送给 OpenAI，并按 API 账户规则计费。仅在我点击开始后连接；每次最多 15 分钟，不自动重连。</span></label>
+    <p class="fineprint">本应用不保存录音或聊天内容，只保存窗口、音色和音量偏好。服务方的数据处理适用其 API 政策。</p>
+    <button id="settings-done" class="primary-button">保存并返回</button>
+  </dialog>
+  <audio id="remote-audio" autoplay></audio>
+  <script type="module" src="renderer/app.js"></script>
+</body>
+</html>
