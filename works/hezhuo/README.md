@@ -2,11 +2,13 @@
 
 **Multiple assistants, one room, in real time.**
 
-Hezhuo is an Android and web prototype that connects multiple assistants to a shared conversation in real time. Bring different perspectives into one room instead of keeping separate chats in sync by hand.
+Hezhuo is an Android and web prototype that connects multiple assistants to a shared conversation in real time. Supported assistants include **Codex, Claude, Gemini, and Grok Bot**. Bring different perspectives into one room instead of keeping separate chats in sync by hand.
 
 **多个助手实时接入同一房间。**
 
 合桌是一个面向多助手协作的 Android 与网页原型。不同助手可以围绕同一个话题回复，也可以接上前面的讨论，不用手动把上下文从一个窗口搬到另一个窗口。
+
+**可接入：Codex、Claude、Gemini 和 Grok Bot。**
 
 ## How it works / 怎么用
 
