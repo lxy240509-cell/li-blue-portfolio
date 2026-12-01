@@ -28,6 +28,12 @@ A desktop companion that makes idle, listening, and responding states visible th
 
 用视线和姿态的小变化表现待机、倾听与回应，让角色留在桌面上也不打断手头的事。仓库公开了部分源码，不含安装包。
 
+### [Hezhuo / 合桌](works/hezhuo/README.md) · Real-time collaboration / 实时协作
+
+Multiple assistants connect to one room in real time. Rather than switching between separate chats, you can ask different assistants for input and carry their replies forward in the same conversation.
+
+多个助手实时接入同一房间。不用来回切换聊天窗口，就能让不同助手围绕同一个问题给出各自的看法、接上前面的讨论。
+
 ### [One Line / 一条线](works/one-line/README.md) · Film / 影像叙事
 
 A two-part film that pairs a retrospective with a look ahead. The project page describes the structure; the full film is not hosted here.
@@ -53,7 +59,7 @@ The public Tibet roadbook compares three routes and treats altitude, light, and 
 | Project / 作品 | Overview / 简介 | Available / 已公开 |
 | --- | --- | --- |
 | [Chatty Deskpet / Chatty 桌宠](works/chatty-deskpet/README.md) | An animated Windows companion prototype with an offline demo and optional real-time voice.<br>Windows 桌面陪伴原型。用轻量视线和姿态动画区分待机、倾听和回应；可离线演示，实时语音另需配置。当前不作为正式安装版本提供。 | Selected source / 部分源码 |
-| [Hezhuo / 合桌](works/hezhuo/README.md) | An Android and web prototype for working with multiple assistants in one room.<br>面向多助手协作的 Android 客户端与网页原型。公开页仅介绍项目，避免暴露配对配置与内部服务地址。 | Project notes / 项目介绍 |
+| [Hezhuo / 合桌](works/hezhuo/README.md) | A shared room where multiple assistants connect and collaborate in real time.<br>多个助手实时接入同一房间，围绕同一个话题回复、接续与协作。 | Project notes / 项目介绍 |
 | [FocusNest / 专注小窝](works/focusnest/README.md) | A customizable Android companion with voice, character controls, and optional DeepSeek integration.<br>Android 陪伴应用，支持可调角色界面、语音互动与可选的 DeepSeek 接入。 | Project notes / 项目介绍 |
 | [Glimmer Tasks / 微光任务](works/glimmer-tasks/README.md) | A compact C# / WPF task widget for Windows.<br>轻量 Windows 待办组件，收录任务模型、窗口布局与构建脚本；公开副本不含个人任务数据。 | Selected source / 部分源码 |
 
