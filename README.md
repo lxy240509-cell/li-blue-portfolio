@@ -30,9 +30,9 @@ A desktop companion that makes idle, listening, and responding states visible th
 
 ### [Hezhuo / 合桌](works/hezhuo/README.md) · Real-time collaboration / 实时协作
 
-Multiple assistants connect to one room in real time. Rather than switching between separate chats, you can ask different assistants for input and carry their replies forward in the same conversation.
+Codex, Claude, Gemini, and Grok Bot can connect to one room in real time. Rather than switching between separate chats, you can ask different assistants for input and carry their replies forward in the same conversation.
 
-多个助手实时接入同一房间。不用来回切换聊天窗口，就能让不同助手围绕同一个问题给出各自的看法、接上前面的讨论。
+Codex、Claude、Gemini 和 Grok Bot 可以实时接入同一房间。不用来回切换聊天窗口，就能让不同助手围绕同一个问题给出各自的看法、接上前面的讨论。
 
 ### [One Line / 一条线](works/one-line/README.md) · Film / 影像叙事
 
@@ -50,7 +50,7 @@ The public Tibet roadbook compares three routes and treats altitude, light, and 
 
 ## Project Index
 
-**完整目录** · 19 projects across five collections / 五类，共 19 项
+**完整目录** · 21 projects across five collections / 五类，共 21 项
 
 ### 01 · Apps & Tools
 
@@ -59,7 +59,7 @@ The public Tibet roadbook compares three routes and treats altitude, light, and 
 | Project / 作品 | Overview / 简介 | Available / 已公开 |
 | --- | --- | --- |
 | [Chatty Deskpet / Chatty 桌宠](works/chatty-deskpet/README.md) | An animated Windows companion prototype with an offline demo and optional real-time voice.<br>Windows 桌面陪伴原型。用轻量视线和姿态动画区分待机、倾听和回应；可离线演示，实时语音另需配置。当前不作为正式安装版本提供。 | Selected source / 部分源码 |
-| [Hezhuo / 合桌](works/hezhuo/README.md) | A shared room where multiple assistants connect and collaborate in real time.<br>多个助手实时接入同一房间，围绕同一个话题回复、接续与协作。 | Project notes / 项目介绍 |
+| [Hezhuo / 合桌](works/hezhuo/README.md) | A shared room for real-time collaboration with Codex, Claude, Gemini, and Grok Bot.<br>接入 Codex、Claude、Gemini 和 Grok Bot，在同一房间实时协作。 | Project notes / 项目介绍 |
 | [FocusNest / 专注小窝](works/focusnest/README.md) | A customizable Android companion with voice, character controls, and optional DeepSeek integration.<br>Android 陪伴应用，支持可调角色界面、语音互动与可选的 DeepSeek 接入。 | Project notes / 项目介绍 |
 | [Glimmer Tasks / 微光任务](works/glimmer-tasks/README.md) | A compact C# / WPF task widget for Windows.<br>轻量 Windows 待办组件，收录任务模型、窗口布局与构建脚本；公开副本不含个人任务数据。 | Selected source / 部分源码 |
 
@@ -73,6 +73,8 @@ The public Tibet roadbook compares three routes and treats altitude, light, and 
 | [NEX-TERRA](works/nex-terra/README.md) | An interactive browser scene built with native WebGL, without external libraries.<br>网页互动场景。页面布局、交互逻辑和场景绘制分文件组织。 | Selected source / 部分源码 |
 | [Fjord Café / 峡湾咖啡馆](works/fjord-cafe/README.md) | A Three.js study of fjord terrain, lighting, and ambient sound.<br>Three.js 互动场景，围绕峡湾地形、咖啡馆、光线和环境声音组织。 | Project notes / 项目介绍 |
 | [Japanese Village / 日本村落](works/jp-village/README.md) | A Three.js village scene shaped by roads, buildings, and surrounding terrain.<br>Three.js 互动场景，用道路串联建筑与周边自然景观。 | Project notes / 项目介绍 |
+| [Pelican on a Bicycle / 鹈鹕骑车](works/pelican-bike/README.md) | A standalone SVG animation study.<br>同步车轮、曲柄和腿部动作的单文件小动画。 | Demo / 演示 |
+| [Floating Island / 浮空岛](works/floating-island/README.md) | A low-poly Three.js scene built from procedural geometry.<br>不依赖外部模型或贴图的低多边形浮空岛。 | Source / 源码 |
 
 ### 03 · Film & 3D
 
