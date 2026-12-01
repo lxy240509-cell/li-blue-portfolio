@@ -10,6 +10,7 @@ A collection of desktop and mobile apps, browser games, interactive environments
 | --- | --- |
 | [Chatty Deskpet / Chatty 桌宠](works/chatty-deskpet/README.md) | Windows 桌面陪伴原型。用轻量视线和姿态动画区分待机、倾听和回应；可离线演示，实时语音另需配置。当前不作为正式安装版本提供。 |
 | [Hezhuo / 合桌](works/hezhuo/README.md) | 面向多助手协作的 Android 客户端与网页原型。公开页仅介绍项目，避免暴露配对配置与内部服务地址。 |
+| [FocusNest / 专注小窝](works/focusnest/README.md) | Android 陪伴应用，支持可调角色界面、语音互动与可选的 DeepSeek 接入。 |
 | [Glimmer Tasks / 微光任务](works/glimmer-tasks/README.md) | 轻量 Windows 待办组件，收录任务模型、窗口布局与构建脚本；公开副本不含个人任务数据。 |
 
 ## Games & interactive scenes / 游戏与互动
