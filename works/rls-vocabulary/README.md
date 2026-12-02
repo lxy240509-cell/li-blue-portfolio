@@ -2,6 +2,8 @@
 
 **01 · Flagship project · English and Russian vocabulary learning on Android · Version 28**
 
+**[v28 release & files / 第 28 版发布页与文件](https://github.com/lxy240509-cell/li-blue-portfolio/releases/tag/rls-v28)** · [Installation / 安装说明](#download-and-install)
+
 RLS Vocabulary is the largest project in this portfolio. It combines vocabulary study, scheduled review, dictionary lookup, and competitive practice in one Android app. English and Russian keep separate learning progress.
 
 The first three versions were co-developed. Blue Li independently developed the following 25 versions, from Version 4 through Version 28. Original contributor and third-party asset credits are retained in the app.
@@ -16,7 +18,13 @@ The first three versions were co-developed. Blue Li independently developed the 
 | Custom libraries | Import vocabulary from text-based PDF, DOCX, DOC, CSV, TSV, or TXT files. Scanned PDFs require OCR before import. |
 | Personalization | Five local save slots and options for nicknames, avatars, skins, interface materials, and photo backgrounds. |
 
-**Availability:** Portfolio overview only. No public APK is linked here.
+## Download and install
+
+Open the [v28 release](https://github.com/lxy240509-cell/li-blue-portfolio/releases/tag/rls-v28) and check **Assets** for a file ending in `.apk`. GitHub’s **Source code** archives cannot be installed on Android. If an APK is listed, download it to your Android device and open the file to install. Back up your local progress before removing an older build.
+
+### A study session in practice
+
+Pick English or Russian, combine the libraries you need, and start with a small set of new words. Return to due cards on the next study day. If a word looks familiar but is hard to recall, try the Chinese-to-foreign battle mode; if you recognize it on the page but not by ear, switch to listening practice.
 
 ## 中文
 
@@ -34,4 +42,8 @@ RLS 单词是这份作品集中规模最大的项目。它把背词、到期复�
 - **自建词库：** 可导入文字型 PDF、DOCX、DOC、CSV、TSV、TXT。扫描件需先做 OCR。
 - **个性化：** 五个本机存档槽，支持更换昵称、头像、皮肤、材质和相册背景。
 
-**下载状态：** 当前仅展示项目功能，未提供公开 APK 下载。
+### 安装与上手
+
+打开 [第 28 版发布页](https://github.com/lxy240509-cell/li-blue-portfolio/releases/tag/rls-v28)，在 **Assets** 里找后缀为 `.apk` 的文件。**Source code** 是 GitHub 自动打包的源码，不能在 Android 上安装。如果发布页列出了 APK，可下载到 Android 设备后打开文件安装。卸载旧版前，先备份本机学习进度。
+
+第一次使用可以先选英语或俄语，挑一到两套词库做一轮新词，再按到期词复习。看到外语认得、从中文想不起来的词，就练「中文选外语」；拼写眼熟但听不出来的，就练「听音辨义」。
