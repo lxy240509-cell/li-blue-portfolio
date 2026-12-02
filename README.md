@@ -67,7 +67,7 @@ The public Tibet roadbook compares three routes and treats altitude, light, and 
 | Project / 作品 | Overview / 简介 | Available / 已公开 |
 | --- | --- | --- |
 | [RLS Vocabulary / RLS 单词](works/rls-vocabulary/README.md) | Flagship Android app for English and Russian vocabulary: study, review, listening practice, and custom word lists.<br>旗舰 Android 英俄背词应用，包含复习、听力对练和自建词库。 | [v28 release / 第 28 版](https://github.com/lxy240509-cell/li-blue-portfolio/releases/tag/rls-v28) |
-| [Liubai Focus / 留白专注](works/liubai-focus/README.md) | An Android project focused on dedicated focus time.<br>以专注为主题的 Android 应用。 | Project notes / 项目介绍 |
+| [Liubai Focus / 留白专注](works/liubai-focus/README.md) | Android focus timer with an app allowlist and automatic Do Not Disturb.<br>带应用白名单和自动勿扰的 Android 专注计时器。 | [APK v1.0.0 / 安卓安装包](works/liubai-focus/liubai-focus-1.0.0.apk) |
 | [Chatty Deskpet / Chatty 桌宠](works/chatty-deskpet/README.md) | An animated Windows companion prototype with an offline demo and optional real-time voice.<br>Windows 桌面陪伴原型。用轻量视线和姿态动画区分待机、倾听和回应；可离线演示，实时语音另需配置。当前不作为正式安装版本提供。 | Selected source / 部分源码 |
 | [Hezhuo / 合桌](works/hezhuo/README.md) | A shared room for real-time collaboration with Codex, Claude, Gemini, and Grok Bot.<br>接入 Codex、Claude、Gemini 和 Grok Bot，在同一房间实时协作。 | Project notes / 项目介绍 |
 | [FocusNest / 专注小窝](works/focusnest/README.md) | A customizable Android companion with voice, character controls, and optional DeepSeek integration.<br>Android 陪伴应用，支持可调角色界面、语音互动与可选的 DeepSeek 接入。 | Project notes / 项目介绍 |
