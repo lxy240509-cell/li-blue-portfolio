@@ -58,7 +58,7 @@ The public Tibet roadbook compares three routes and treats altitude, light, and 
 
 ## Project Index
 
-**完整目录** · 22 projects across five collections / 五类，共 22 项
+**完整目录** · 23 projects across five collections / 五类，共 23 项
 
 ### 01 · Apps & Tools
 
@@ -70,6 +70,7 @@ The public Tibet roadbook compares three routes and treats altitude, light, and 
 | [Liubai Focus / 留白专注](works/liubai-focus/README.md) | Android focus timer with an app allowlist and automatic Do Not Disturb.<br>带应用白名单和自动勿扰的 Android 专注计时器。 | [APK v1.0.0 / 安卓安装包](works/liubai-focus/liubai-focus-1.0.0.apk) |
 | [Chatty Deskpet / Chatty 桌宠](works/chatty-deskpet/README.md) | An animated Windows companion prototype with an offline demo and optional real-time voice.<br>Windows 桌面陪伴原型。用轻量视线和姿态动画区分待机、倾听和回应；可离线演示，实时语音另需配置。当前不作为正式安装版本提供。 | Selected source / 部分源码 |
 | [Hezhuo / 合桌](works/hezhuo/README.md) | A shared room for real-time collaboration with Codex, Claude, Gemini, and Grok Bot.<br>接入 Codex、Claude、Gemini 和 Grok Bot，在同一房间实时协作。 | Project notes / 项目介绍 |
+| [Sylvia Dream](works/sylvia-dream/README.md) | Windows workspace for Codex, Claude Code, Antigravity, and DeepSeek Harness, with local task history, streaming replies, and file previews.<br>Windows 多模型工作台，支持对话接力、并行任务、本地历史搜索和文件预览。 | [Windows x64 ZIP](works/sylvia-dream/Sylvia-Dream-1.13.0-Windows-x64.zip) |
 | [FocusNest / 专注小窝](works/focusnest/README.md) | A customizable Android companion with voice, character controls, and optional DeepSeek integration.<br>Android 陪伴应用，支持可调角色界面、语音互动与可选的 DeepSeek 接入。 | Project notes / 项目介绍 |
 | [Glimmer Tasks / 微光任务](works/glimmer-tasks/README.md) | A compact C# / WPF task widget for Windows.<br>轻量 Windows 待办组件，收录任务模型、窗口布局与构建脚本；公开副本不含个人任务数据。 | Selected source / 部分源码 |
 
